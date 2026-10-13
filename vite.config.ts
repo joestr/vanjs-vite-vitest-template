@@ -3,7 +3,7 @@ import { fileURLToPath, URL } from "url";
 
 export default defineConfig({
   optimizeDeps: {
-    esbuildOptions: {
+    rolldownOptions: {
       tsconfig: "tsconfig.vite.json"
     },
   },
